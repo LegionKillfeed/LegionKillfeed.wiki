@@ -4,7 +4,7 @@ Benvenuto nel **Wiki di Legion Killfeed**, la tua risorsa di riferimento per com
 
 ## Per iniziare
 
-- [Come configurare il bot] (#how-to-set-up-the-bot)
+- [Come configurare il bot](#how-to-set-up-the-bot)
 - [Domande frequenti e suggerimenti](#faqs)
 
 ---
