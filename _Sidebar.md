@@ -1,5 +1,5 @@
 # [🏠 Home](Home.md)
-
+# [Website](https://killfeed.co/)
 ## 🌍 Commands  
 🇩🇪 [Befehl](Befehl-🇩🇪)  
 🇮🇹 [Comandi](Comandi-🇮🇹)  
@@ -18,7 +18,7 @@
 [![Discord for Legion Killfeed](https://i.postimg.cc/Wzr1mnD7/discordo-1.png)](https://discord.gg/LegionKillfeed)  
 [![YouTube for Legion Killfeed](https://i.postimg.cc/vmQhp2bc/Legion-Tube.png)](https://youtube.com/@LegionKillfeed)  
 [![KoFi for Legion Killfeed](https://i.postimg.cc/Vk94ZPyx/Legion-Fi.png)](https://ko-fi.com/LegionKillfeed)  
-[![TikTok for Legion Killfeed](https://i.postimg.cc/zf075wGp/Legion-Tok.png)](https://www.tiktok.com/@legionkillfeedd)  
+[![TikTok for Legion Killfeed](https://i.postimg.cc/zf075wGp/Legion-Tok.png)](https://www.tiktok.com/@legionkillfeed)  
 
 ---  
 
