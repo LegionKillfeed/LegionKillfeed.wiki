@@ -1,4 +1,4 @@
- [Home](Home)
+[![Legion Killfeed](https://killfeed.co/a/i/lkb.png)](Home)
 
 | [Privacy Policy🛡️](https://killfeed.co/legal#privacy-policy) | [FAQs❓](#faqs) |
 |---------|-------------|
