@@ -1,5 +1,3 @@
-| [Español](_ES) | [Français](_FR) | [Deutsch](_DE) |
-|---------|-------------|-------------|
-| [عربي](_AE)  | [Русский](_RU) | [Italian](_IT)  | 
-
-[![Legion Killfeed](https://killfeed.co/a/i/lkb.png)](Home)
+| [Español](_ES) | [Français](_FR) | [Deutsch](_DE) | [Jump to top of FAQs](#faqs) |
+|---------|-------------|-------------|-------------|
+| [عربي](_AE)  | [Русский](_RU) | [Italian](_IT)  | [Jump to top](#legion-killfeed-wiki) |
