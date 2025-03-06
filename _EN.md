@@ -1,4 +1,4 @@
-# [Legion Killfeed](https://killfeed.co) - WIKI
+# [Legion Killfeed](https://killfeed.co) Wiki
 
 Welcome to the **Legion Killfeed Wiki**, your go-to resource for understanding and utilizing all features of the bot. Here, you will find documentation on commands, setup guides, FAQs, and more.
 
