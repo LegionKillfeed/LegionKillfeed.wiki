@@ -1,4 +1,4 @@
-# [![Legion Killfeed](https://killfeed.co/a/i/lkb.png)](https://killfeed.co) - WIKI
+# [Legion Killfeed](https://killfeed.co) - WIKI
 
 Welcome to the **Legion Killfeed Wiki**, your go-to resource for understanding and utilizing all features of the bot. Here, you will find documentation on commands, setup guides, FAQs, and more.
 
@@ -6,32 +6,6 @@ Welcome to the **Legion Killfeed Wiki**, your go-to resource for understanding a
 
 - [How to Set Up the Bot](#how-to-set-up-the-bot)
 - [Common Issues & Troubleshooting](#faqs)
-
-## 🌍 Multilingual Support
-
-Legion Killfeed supports multiple languages for better accessibility. Choose your preferred language:
-
-- 🇬🇧 [Commands](Commands-🇬🇧)
-- 🇩🇪 [Befehl](Befehl-🇩🇪)
-- 🇮🇹 [Comandi](Comandi-🇮🇹)
-- 🇪🇸 [Comandos](Comandos-🇪🇸)
-- 🇫🇷 [Commandes](Commandes-🇫🇷)
-- 🇷🇺 [Команды](Команды-🇷🇺)
-- 🇦🇪 [الأوامر](الأوامر-🇦🇪)
-
-### Links
-
-- 🔗
-  - 🌐 [Official Website](https://killfeed.co/)
-  - 📹 [Video Tutorials](https://killfeed.co/videos)
-  - 💬 [Join Our Discord](https://discord.gg/LegionKillfeed)
-  - 🎮 [All Bot Commands](/Commands-🇬🇧)
-  - 🔨 [Economy & Trader Tools](https://killfeed.co/tools)
-- **Legal & Terms**
-  - 🛡️[Privacy Policy](https://killfeed.co/legal#privacy-policy)
-  - 📜[Terms of Service](https://killfeed.co/legal#terms-of-service)
-- **FAQs & Troubleshooting**
-  - ❓[Frequently Asked Questions](#faqs)
 
 ---
 
@@ -54,8 +28,6 @@ Legion Killfeed supports multiple languages for better accessibility. Choose you
 - If token is successful do `/setup channels` and the bot explains the rest.
 
 ### [`Bot Invite`](https://discord.com/oauth2/authorize?client_id=1122337769008680971 "Click to add bot to your server")
-
-![Legion Killfeed is rated the best](https://i.ibb.co/VYG3WVvg/Legion-Best.png)
 
 ---
 
@@ -606,18 +578,4 @@ Legion Killfeed supports multiple languages for better accessibility. Choose you
 
 ---
 
-<sub>[Jump to top](#legion-killfeed-wiki)
-[Jump to top of FAQs](#faqs)
-[Killfeed Website](https://killfeed.co/)
-[Commands](https://killfeed.co/commands)
-[More FAQs](https://killfeed.co/faqs)
-[Legal](https://killfeed.co/legal)
-[Economy & Trader Tool](https://killfeed.co/tools)
-[Video Tutorials](https://killfeed.co/videos)
-</sub>
-
----
-
-[![LegionKillfeed](https://killfeed.co/a/i/lkb.png)](https://killfeed.co) ![Legion Killfeed Logo](https://killfeed.co/a/i/LK.gif)
-
-[![Legion Killfeed is rated the best](https://i.ibb.co/VYG3WVvg/Legion-Best.png)](https://killfeed.co/reviews)
+![Legion Killfeed Logo](https://killfeed.co/a/i/LK.gif) [![LegionKillfeed](https://killfeed.co/a/i/lkb.png)](https://killfeed.co)
