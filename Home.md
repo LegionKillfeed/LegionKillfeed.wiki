@@ -12,13 +12,14 @@ Welcome to the **Legion Killfeed Wiki**, your go-to resource for understanding a
   
 ## 🌍 Multilingual Support  
 Legion Killfeed supports multiple languages for better accessibility. Choose your preferred language:  
-- 🇬🇧 [English](docs/lang/EN.md)  
-- 🇫🇷 [Français](docs/lang/FR.md)  
-- 🇩🇪 [Deutsch](docs/lang/DE.md)  
-- 🇪🇸 [Español](docs/lang/ES.md)  
-- 🇮🇹 [Italiano](docs/lang/IT.md)  
-- 🇷🇺 [Русский](docs/lang/RU.md)  
-- 🇦🇪 [العربية](docs/lang/UAE.md)  
+- 🇬🇧 [Commands](Commands-🇬🇧)  
+- 🇩🇪 [Befehl](Befehl-🇩🇪)  
+- 🇮🇹 [Comandi](Comandi-🇮🇹)  
+- 🇪🇸 [Comandos](Comandos-🇪🇸)  
+- 🇫🇷 [Commandes](Commandes-🇫🇷)  
+- 🇬🇧 [Commands](Commands-🇬🇧)  
+- 🇷🇺 [Команды](Команды-🇷🇺)  
+- 🇦🇪 [الأوامر](الأوامر-🇦🇪)   
   
 ---    
   
