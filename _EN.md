@@ -5,7 +5,7 @@ Welcome to the **Legion Killfeed Wiki**, your go-to resource for understanding a
 ## 📜 Getting Started
 
 - [How to Set Up the Bot](#how-to-set-up-the-bot)
-- [Common Issues & Troubleshooting](#faqs)
+- [FAQs & Tips](#faqs)
 
 ---
 
