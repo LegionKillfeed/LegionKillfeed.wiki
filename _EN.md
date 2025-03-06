@@ -33,8 +33,6 @@ Welcome to the **Legion Killfeed Wiki**, your go-to resource for understanding a
 
 ## Commands
 
----
-
 ### Subscriber Only
 
 | Command | Description |
