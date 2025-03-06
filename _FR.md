@@ -85,7 +85,7 @@ Rejoignez le [Discord Legion Killfeed](https://discord.gg/LegionKillfeed) pour r
 > [!WARNING]  
 > Mentionner le staff dans les tickets sera mal perçu ; nous sommes déjà en train de traiter votre demande et nous répondrons dès que possible.  
   
-   <sub>[Retour en haut](#premiers-pas) | [Retour aux FAQ](#faqs)</sub>  
+   <sub>[Retour en haut](#legion-killfeed-wiki) | [Retour aux FAQ](#faqs)</sub>  
   
 ---  
   
@@ -103,7 +103,7 @@ Rejoignez le [Discord Legion Killfeed](https://discord.gg/LegionKillfeed) pour r
 > `/gameplay edit choice: option: filename:`   
 > <sub>pour ajouter le nouveau fichier json à l’ObjectSpawnerArr dans cfggameplay.json<sub>  
   
-   <sub>[Retour en haut](#premiers-pas) | [Retour aux FAQ](#faqs)</sub>  
+   <sub>[Retour en haut](#legion-killfeed-wiki) | [Retour aux FAQ](#faqs)</sub>  
   
 ---  
   
@@ -114,14 +114,14 @@ Rejoignez le [Discord Legion Killfeed](https://discord.gg/LegionKillfeed) pour r
 > Nous avons plus de 150 commandes discord  
 > Notre tableau de bord est actuellement en cours de développement  
   
-   <sub>[Retour en haut](#premiers-pas) | [Retour aux FAQ](#faqs)</sub>  
+   <sub>[Retour en haut](#legion-killfeed-wiki) | [Retour aux FAQ](#faqs)</sub>  
   
 ---  
   
 ### Q : Existe-t-il un planificateur ?  
 **R : Un planificateur sera prochainement disponible pour aider à résoudre le problème avec le trader. Actuellement, toutes les commandes du planificateur affichées sur discord ne fonctionnent pas tant que celui-ci n’est pas finalisé.**  
   
-   <sub>[Retour en haut](#premiers-pas) | [Retour aux FAQ](#faqs)</sub>  
+   <sub>[Retour en haut](#legion-killfeed-wiki) | [Retour aux FAQ](#faqs)</sub>  
   
 ---  
   
@@ -152,7 +152,7 @@ Rejoignez le [Discord Legion Killfeed](https://discord.gg/LegionKillfeed) pour r
 >  - organiser leurs pensées  
 >  - rester concentrées lors des conversations  
   
-   <sub>[Retour en haut](#premiers-pas) | [Retour aux FAQ](#faqs)</sub>  
+   <sub>[Retour en haut](#legion-killfeed-wiki) | [Retour aux FAQ](#faqs)</sub>  
   
 ---  
   
@@ -161,7 +161,7 @@ Rejoignez le [Discord Legion Killfeed](https://discord.gg/LegionKillfeed) pour r
 > [!NOTE]  
 > La commande `/setup new` ne réactivera plus le service, car elle a été utilisée pour contourner le paiement de l’abonnement.  
   
-   <sub>[Retour en haut](#premiers-pas) | [Retour aux FAQ](#faqs)</sub>  
+   <sub>[Retour en haut](#legion-killfeed-wiki) | [Retour aux FAQ](#faqs)</sub>  
   
 ---  
   
@@ -175,7 +175,7 @@ Rejoignez le [Discord Legion Killfeed](https://discord.gg/LegionKillfeed) pour r
 > Violé nos [ToS](https://killfeed.co/legal#terms-of-service).  
 > Ces personnes n’auront plus jamais accès à nos services ; c’est de leur fait et aucun compromis ne sera fait.  
   
-   <sub>[Retour en haut](#premiers-pas) | [Retour aux FAQ](#faqs)</sub>  
+   <sub>[Retour en haut](#legion-killfeed-wiki) | [Retour aux FAQ](#faqs)</sub>  
   
 ---  
   
@@ -186,7 +186,7 @@ Rejoignez le [Discord Legion Killfeed](https://discord.gg/LegionKillfeed) pour r
 > Étiez-vous membre du discord au moment de votre abonnement ou avant d’essayer d’utiliser le token ? Sinon, ouvrez un ticket [ici](https://discord.com/channels/1122399232414990438/1138583694517489764) et demandez à un développeur de vérifier votre activation  
 > Si tout est actif mais que vous recevez toujours l’erreur, par exemple via une commande, il se peut que vous ne soyez pas dans le canal attribué à ces commandes. Le message d’abonnement est une réponse de secours pour certaines commandes et nous le mettons à jour afin qu’il reflète précisément l’erreur.  
   
-   <sub>[Retour en haut](#premiers-pas) | [Retour aux FAQ](#faqs)</sub>  
+   <sub>[Retour en haut](#legion-killfeed-wiki) | [Retour aux FAQ](#faqs)</sub>  
   
 ---  
   
@@ -202,7 +202,7 @@ Rejoignez le [Discord Legion Killfeed](https://discord.gg/LegionKillfeed) pour r
 > [!WARNING]  
 > *Mentionner un rôle ajoutera tous les membres ayant ce rôle au ticket*  
   
-   <sub>[Retour en haut](#premiers-pas) | [Retour aux FAQ](#faqs)</sub>  
+   <sub>[Retour en haut](#legion-killfeed-wiki) | [Retour aux FAQ](#faqs)</sub>  
   
 ---  
   
