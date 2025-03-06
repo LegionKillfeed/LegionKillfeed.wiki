@@ -7,8 +7,7 @@
 | [![YouTube for Legion Killfeed](https://killfeed.co/a/gh/LegionTube.png)](https://youtube.com/@LegionKillfeed) | [![TikTok for Legion Killfeed](https://killfeed.co/a/gh/LegionTok.png)](https://www.tiktok.com/@legionkillfeed) |
 | [Video Tutorials 📺](https://killfeed.co/videos) | [Tools 🔨](https://killfeed.co/tools) |
 | [![KoFi for Legion Killfeed](https://killfeed.co/a/gh/LegionFi.png)](https://ko-fi.com/LegionKillfeed) | [![Donate Via PayPal](https://killfeed.co/a/gh/LegionPay.png)](https://PayPal.Me/CoderSoul) |
-| <sub>[Jump to top](#legion-killfeed-wiki) </sub>|  |
-| | <sub>[Jump to top of FAQs](#faqs)</sub> |
+| <sub>[Commands](#commands)</sub> | <sub>[Jump to top](#legion-killfeed-wiki)</sub> |
 
 
 [![Legion Killfeed is rated the best](https://i.ibb.co/VYG3WVvg/Legion-Best.png)](https://www.trustpilot.com/review/killfeed.co)  
