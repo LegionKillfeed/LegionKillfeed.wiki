@@ -1,6 +1,4 @@
 # Legion Killfeed Wiki  
-
-![Legion Killfeed Logo](https://killfeed.co/a/i/LK.gif) [![LegionKillfeed](https://killfeed.co/a/i/lkb.png)](https://killfeed.co)
   
 Welcome to the **Legion Killfeed Wiki**, your go-to resource for understanding and utilizing all features of Legion Killfeed to get the most out of the bot and your server.  
 
