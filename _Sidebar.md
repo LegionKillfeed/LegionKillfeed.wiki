@@ -1,4 +1,4 @@
-# [🏠 Home](Home.md)
+# [🏠 Home](Home)
 # [Website](https://killfeed.co/)
 ## 🌍 Commands  
 🇬🇧 [Commands](Commands-🇬🇧)  
