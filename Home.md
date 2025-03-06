@@ -51,20 +51,20 @@ Join the [Legion Killfeed Discord](https://discord.gg/LegionKillfeed) for the la
 ---
 
 ### How to set up the bot
-**➥ Be a Discord Member of `Legion Killfeed`
+➥ Be a Discord Member of `Legion Killfeed`
 ➥ Go to [Ko-Fi's Website](https://Ko-Fi.com "Click to open Ko-Fi Website") & make account
-# ➥ Link your `Ko-Fi` account to your `discord` account [Discord Settings](https://ko-fi.com/Discord/Settings "Click to open Ko-Fi settings website")
+➥ Link your `Ko-Fi` account to your `discord` account [Discord Settings](https://ko-fi.com/Discord/Settings "Click to open Ko-Fi settings website")
 ➥ Subscribe on [Ko-Fi](https://ko-fi.com/LegionKillfeed/tiers "Click to open Ko-Fi Website")
 
-On Nitrado:**
--# ◌ My Account ⬎
--# ◌ [Developer Portal](https://server.nitrado.net/eng/developer/tokens) ⬎
--# ◌ Long Life Tokens ⬎
--# ◌ Login ⬎
--# ◌ Tick service ONLY ⬎
+On Nitrado:
+-# My Account ⬎
+-# [Developer Portal](https://server.nitrado.net/eng/developer/tokens) ⬎
+-# Long Life Tokens ⬎
+-# Login ⬎
+-# Tick service ONLY ⬎
 -# Name token (anything) ⬎
--# ◌ Copy token and use `/setup token NITRADO_TOKEN`
--# ◌ If token is successful do `/setup channels` and the bot explains the rest.
+-# Copy token and use `/setup token NITRADO_TOKEN`
+-# If token is successful do `/setup channels` and the bot explains the rest.
 
 -#  [`Website Home`](https://killfeed.co/ "Click to go to Legion's website") |  [`Tools`](https://www.killfeed.co/tools "Click to view killfeed tools") |  [`Privacy Policy`](https://killfeed.co/legal#privacy-policy "Click to open Privacy Policy")  |  [`Terms of Service`](https://killfeed.co/legal#terms-of-service "Click to open Terms of Service")
 -# [`DayZ Compare Tool`](https://killfeed.co/dayz/compare-files "Click to jump to Dayz Compare Tool") | [`DayZ Help`](https://killfeed.co/dayz "Click to go to Legion's website") | [`Feature List`](https://discord.com/channels/1122399232414990438/1130522659017465966/1131458356436013056 "Click to jump to discord channel") | [`Handy links`](https://discord.com/channels/1122399232414990438/1258288138741354496/1258293165757042820 "Click to jump to discord channel")
