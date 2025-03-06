@@ -2,7 +2,7 @@
 
 Welcome to the **Legion Killfeed Wiki**, your go-to resource for understanding and utilizing all features of the bot. Here, you will find documentation on commands, setup guides, FAQs, and more.
 
-## 📜 Getting Started
+## Getting Started
 
 - [How to Set Up the Bot](#how-to-set-up-the-bot)
 - [FAQs & Tips](#faqs)
@@ -350,7 +350,7 @@ Welcome to the **Legion Killfeed Wiki**, your go-to resource for understanding a
 
 ---
 
-## FAQs Frequently Asked Questions - Legion Killfeed
+### <a name="faqs">FAQs Frequently Asked Questions</a>
 
 ---
 
