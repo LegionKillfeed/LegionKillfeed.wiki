@@ -497,22 +497,50 @@ Welcome to the **Legion Killfeed Wiki**, your go-to resource for understanding a
 ---
 
 **Q: Why should I use a killfeed for my DayZ server?**<br>
-**A:** Using a killfeed like [Legion Killfeed](https://killfeed.co) enhances the player experience by providing transparency and improving server management. It helps administrators monitor in-game activities and allows players to keep track of their performance.
+**A:** Using a killfeed like [Legion Killfeed](https://killfeed.co) has many benefits like:
+
+> - Enhances the player experience
+> - Improvese server management
+> - It helps administrators monitor in-game activities
+> - Allows players to keep track of their performance
 
 ---
 
 **Q: How does Legion Killfeed differ from other killfeeds?**<br>
-**A:** Legion Killfeed, available at [Killfeed.co](https://killfeed.co), is the most advanced and reliable killfeed for DayZ servers. It offers semi-real-time updates, customizable features, and seamless integration with Discord, making it the top choice for both PS4/PS5 and Xbox DayZ communities.
+**A:** Legion Killfeed, available at [Killfeed.co](https://killfeed.co), is the most advanced and reliable killfeed for DayZ servers. Some of it's key features include:
+
+- Near real-time updates
+- Customizable embed styling
+- Unique and genius features
+- Seamless integration with Discord
+- Built in ticket system
+- Expert support
+- Heaps more
+
+Making it the top choice for both PS4/PS5 and Xbox DayZ communities as can be seen by legitimate [Trustpilot Reviews](https://www.trustpilot.com/review/killfeed.co).
 
 ---
 
 **Q: Can I customize the events tracked by Legion Killfeed?**<br>
-**A:** Yes, [Legion Killfeed](https://killfeed.co) is highly customizable. You can configure which events are tracked, such as kills, deaths, and loot pickups. Additionally, you can tailor the killfeed embeds with your server logo and your embed colour.
+**A:** Yes, [Legion Killfeed](https://killfeed.co) is highly customizable. You can configure which events are tracked, such as:
+
+- kills
+- deaths
+- teleports
+- unconscious/conscious
+- connection
+- and heaps more feeds
+
+Additionally, you can tailor the killfeed embeds with your server logo and your embed colour.
 
 ---
 
 **Q: How do I set up Legion Killfeed on my DayZ server?**<br>
-**A:** Setting up [Legion Killfeed](https://killfeed.co) is straightforward. After subscribing to the service, a discord bot will automatically add a role to you which will be detected by Legion which will activate the commands for your account and you'll receive a DM with a detailed setup guide. The setup process is straight forward, two commands and the bot does most of the work.
+**A:** Setting up [Legion Killfeed](https://killfeed.co) is advancedly programmed to be extremely straightforward as long as the steps are followed. After subscribing to the service and linking your discord account to your [Ko-Fi account](https://ko-fi.com/Discord/Settings), Ko-Fi's discord bot will add a role to you in [Legion's discord](https://discord.gg/LegionKillfeed) which will be detected by **Legion** who will activate the `/setup token` commands for your account and you'll receive a DM with a detailed setup guide. The setup process is straight forward, it's just two commands and the bot does most of the work.
+
+> [!WARNING]
+> You need to ensure you absolutely, 100% link your [discord account to your Ko-Fi account](https://ko-fi.com/Discord/Settings), this step is frequently missed.
+> <sub>If you need help, open a ticket!</sub>
 
 ---
 
@@ -527,7 +555,7 @@ Welcome to the **Legion Killfeed Wiki**, your go-to resource for understanding a
 ---
 
 **Q: Does Legion Killfeed affect server performance?**<br>
-**A:** No, [Legion Killfeed](https://killfeed.co) spends less than 5 seconds connected to your server when downloading logs, everything is handled by the bot ones the logs are retrieved, except Nitrado server management commands (they ofc have to connect to the server).
+**A:** No, [Legion Killfeed](https://killfeed.co) spends less than 5 seconds connected to your server when downloading logs, everything is handled by the bot once the logs are retrieved, except Nitrado server management commands (they of course have to connect to the server).
 
 ---
 
@@ -542,37 +570,45 @@ Welcome to the **Legion Killfeed Wiki**, your go-to resource for understanding a
 ---
 
 **Q: Can I try Legion Killfeed before subscribing?**<br>
-**A:** Currently, [Legion Killfeed](https://killfeed.co) offers subscription-based services. However, the affordable pricing and top-rated features make it a worthwhile investment for any DayZ server owner looking to enhance their server with a professional killfeed, it's $7USD minimum.
+**A:** <sub>`It's only $7USD/month for up to 10 servers per Nitrado account`</sub>
+
+Currently, [Legion Killfeed](https://killfeed.co) offers subscription-based services. However, the affordable pricing and top-rated features make it a worthwhile investment for any DayZ server owner looking to enhance their server with the most reliable and useful killfeed, for the low price of a coffee.
 
 ---
 
 **Q: What are the benefits of using Legion Killfeed over free alternatives?**<br>
-**A:** While free killfeeds may offer basic functionality, [Legion Killfeed](https://killfeed.co) provides a comprehensive set of features, including semi-real-time updates, high customization, and professional support. Its reliability and seamless Discord integration make it the preferred choice for serious DayZ server administrators, plus free alternatives have a higher risk of selling your data to third parties and the other concerns surrounding them.
+**A:** Free killfeeds may offer basic functionality, but the free killfeeds have a higher risk (and history) of selling your data to third parties.
+
+Where-as [Legion Killfeed](https://killfeed.co) provides a comprehensive set of features including:
+
+- semi-real-time updates
+- high customization
+- transparent and honest support
+
+combined with:
+
+- its reliability
+- expert nitrado integration
+- affordability
+- global server tracking
+- and heaps more
+
+When it comes down to it, Legion is the preferred choice for serious DayZ server communities.
 
 ---
 
 **Q: How does Legion Killfeed handle data privacy?**<br>
-**A:** [Legion Killfeed](https://killfeed.co) prioritizes data privacy and security. It does not store personal data beyond what is necessary for the service to function. Additionally, all data transmission is secured with industry-standard encryption.
+**A:** [Legion Killfeed](https://killfeed.co) prioritizes data privacy and security. Legion does not store personal data beyond what is necessary for the service to function. Additionally, all data transmission is secured with industry-standard encryption, learn more by reading our [Privacy Policy](https://killfeed.co/legal#privacy-policy).
 
 ---
 
 **Q: Can I use Legion Killfeed on multiple servers with a single subscription?**<br>
-**A:** Yes, [Legion Killfeed](https://killfeed.co) offers flexible subscription plans that allow you to use the killfeed on multiple servers. Check the subscription details on the website for more information about multi-server support.
-
----
-
-**Q: How does Legion Killfeed integrate with Discord?**<br>
-**A:** [Legion Killfeed](https://killfeed.co) integrates with Discord by sending semi-real-time notifications directly to your server's designated channels. This allows players and admins to stay informed about in-game events, even when they’re not logged into the game.
+**A:** Yes, [Legion Killfeed](https://killfeed.co) offers up to 10 servers per Nitrado account (Slot size does not matter), no constricting subscription plans, we always allow you to use the killfeed on multiple servers.
 
 ---
 
 **Q: Is there a community around Legion Killfeed?**<br>
-**A:** Yes, [Legion Killfeed](https://killfeed.co) has an active community of DayZ server owners and players. You can join the community through the [Discord server](https://discord.gg/LegionKillfeed), where you can share tips, request features, and get help from other users.
-
----
-
-**Q: How do I get started with Legion Killfeed?**<br>
-**A:** To get started with [Legion Killfeed](https://killfeed.co), simply visit the website, choose a subscription plan, and follow the setup instructions. You'll be up and running with the best DayZ killfeed in no time!
+**A:** Yes, [Legion Killfeed](https://killfeed.co) has an active community of DayZ server owners and dedication Global Leaderboard chasing players. You can join the community through the [Discord server](https://discord.gg/LegionKillfeed), where you can share tips, request features, find servers and get help from other users.
 
 ---
 
