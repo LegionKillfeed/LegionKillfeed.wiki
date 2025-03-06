@@ -1,6 +1,7 @@
 # [🏠 Home](Home.md)
 # [Website](https://killfeed.co/)
 ## 🌍 Commands  
+🇬🇧 [Commands](Commands-🇬🇧)  
 🇩🇪 [Befehl](Befehl-🇩🇪)  
 🇮🇹 [Comandi](Comandi-🇮🇹)  
 🇪🇸 [Comandos](Comandos-🇪🇸)  
