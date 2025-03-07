@@ -1,3 +1,5 @@
+📖 Available in: [🇬🇧 EN](../English) | [🇪🇸 ES](../Spanish) | [🇩🇪 DE](../German) | [🇫🇷 FR](../French) | [🇮🇹 IT](../Italian) | [🇷🇺 RU](../Russian) | [🇦🇪 AR](../Arabic)
+
 [![Legion Killfeed](https://killfeed.co/a/i/lkb.png)](Home)
 
 | [Privacy Policy🛡️](https://killfeed.co/legal#privacy-policy) | [FAQs❓](#faqs) |
