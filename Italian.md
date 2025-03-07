@@ -2,6 +2,8 @@
 
 Benvenuto nel **Wiki di Legion Killfeed**, la tua risorsa di riferimento per comprendere e utilizzare tutte le funzionalità del bot. Qui troverai documentazione su comandi, guide all'installazione, domande frequenti e altro ancora.
 
+<a name="getting-started"></a>
+
 ## Per iniziare
 
 - [Come configurare il bot](#how-to-set-up-the-bot)
@@ -9,11 +11,13 @@ Benvenuto nel **Wiki di Legion Killfeed**, la tua risorsa di riferimento per com
 
 ---
 
+<a name="how-to-setup-bot"></a>
+
 ### Come configurare il bot
 
-- ➥ Diventa un membro Discord di 'Legion Killfeed'
+- ➥ Diventa un membro Discord di `Legion Killfeed`
 - ➥ Vai su [Sito Web di Ko-Fi](https://Ko-Fi.com "Fai clic per aprire il sito Web di Ko-Fi") e crea un account
-- ➥ Collega il tuo  account "Ko-Fi" al tuo  account "discord" [Impostazioni discord](https://ko-fi.com/Discord/Settings "Fai clic per aprire il sito Web delle impostazioni Ko-Fi")
+- ➥ Collega il tuo  account `Ko-Fi` al tuo  account `discord` [Impostazioni discord](https://ko-fi.com/Discord/Settings "Fai clic per aprire il sito Web delle impostazioni Ko-Fi")
 - ➥ Iscriviti su [Ko-Fi](https://ko-fi.com/LegionKillfeed/tiers "Clicca per aprire il sito web Ko-Fi")
 
 **Su Nitrado:**
@@ -27,38 +31,50 @@ Benvenuto nel **Wiki di Legion Killfeed**, la tua risorsa di riferimento per com
 - Copia il token e usa `/setup token NITRADO_TOKEN`
 - Se il token ha successo, fai `/setup channels` e il bot spiega il resto.
 
-### ['Invito bot'](https://discord.com/oauth2/authorize?client_id=1122337769008680971 "Clicca per aggiungere il bot al tuo server")
+<a name="bot-invite"></a>
+
+### [`Bot Invite`](https://discord.com/oauth2/authorize?client_id=1122337769008680971 "Clicca per aggiungere il bot al tuo server")
 
 ---
 
+<a name="commands"></a>
+
 ## Comandi
+
+<a name="subscriber-only"></a>
 
 ### Solo per abbonati
 
 | Comando | Descrizione |
 |---------|-------------|
-| `/ripristina statistiche giocatore` | Cancella le statistiche di un giocatore. [ATTENZIONE: Questo non può essere annullato!!]|
-| `/ripristina il server delle statistiche` | Cancella le statistiche di un server. [ATTENZIONE: Questo non può essere annullato!!]|
+| `/reset stats player` | Cancella le statistiche di un giocatore. [ATTENZIONE: Questo non può essere annullato!!]|
+| `/reset stats server` | Cancella le statistiche di un server. [ATTENZIONE: Questo non può essere annullato!!]|
+
+<a name="subscriber-setup"></a>
 
 ### Impostazione
 
 | Comando | Descrizione |
 |---------|-------------|
-| `/token di configurazione` |  Aggiungi Server/i utilizzando un Token Nitrado (TOKEN USER ONLY)|
-| `/configura canali` |  Configurazione automatizzata (creazione del canale + permanenti del canale) necessaria per attivare killfeed (TOKEN USER ONLY)|
+| `/setup token` |  Aggiungi Server/i utilizzando un Token Nitrado (TOKEN USER ONLY)|
+| `/setup channels` |  Configurazione automatizzata (creazione del canale + permanenti del canale) necessaria per attivare killfeed (TOKEN USER ONLY)|
 | `/setup activate` |  Riattiva il processo di killfeed se per qualsiasi motivo è stato disattivato dal bot. (SOLO UTENTE TOKEN)|
 | `/set discord` |  Assegna il server discord (SOLO UTENTE TOKEN)|
+
+<a name="subscriber-additional"></a>
 
 ### Impostazioni aggiuntive
 
 | Comando | Descrizione |
 |---------|-------------|
-| `/impostazioni assegnazione canali` |  Assegna il feed al canale (Admin+)|
-| `/impostazioni canali crea` |  Aggiungi un canale dall'elenco dei canali per il server selezionato (Admin+)|
+| `/settings channels assign` |  Assegna il feed al canale (Admin+)|
+| `/settings channels create` |  Aggiungi un canale dall'elenco dei canali per il server selezionato (Admin+)|
 | `/settings flag_logs` |  Contrassegnare i log di compilazione per separare il canale (amministratore)|
-| `/Avvio automatico di Legion` |  Riavvia automaticamente il server se fermato per 10 minuti|
+| `/legion autostart` |  Riavvia automaticamente il server se fermato per 10 minuti|
 
 ---
+
+<a name="admin"></a>
 
 ### Amministratore
 
@@ -66,52 +82,64 @@ Benvenuto nel **Wiki di Legion Killfeed**, la tua risorsa di riferimento per com
 |---------|-------------|
 | `/admin tracker` | Tenere traccia dell'utilizzo dei comandi|
 
+<a name="killfeed-settings"></a>
+
 ### Impostazioni per Killfeed (Admin)
 
 | Comando | Descrizione |
 |---------|-------------|
-| `/visualizzazione impostazioni` |  Visualizza le impostazioni del tuo server nel database di Legion.|
-| `/settings ruoli di amministratore` |  Aggiungi l'autorizzazione killfeed a un ruolo discord da un elenco di autorizzazioni (Admin)|
-| `/settings ruolo collegato` |  Ruolo assegnato ai membri quando collegano il loro account|
-| `/impostazioni alimenta pulito` |  Abilita/Disabilita i messaggi di eliminazione per Stato, Mappe di calore, Classifiche|
-| `/impostazioni economia` |  Tutte le impostazioni economiche tranne le taglie|
-| `/impostazioni bounty` |  Assegna ai tuoi server l'importo predefinito della ricompensa (necessario per abilitare il canale della ricompensa)|
+| `/settings view` |  Visualizza le impostazioni del tuo server nel database di Legion.|
+| `/settings admin roles` |  Aggiungi l'autorizzazione killfeed a un ruolo discord da un elenco di autorizzazioni (Admin)|
+| `/settings linked role` |  Ruolo assegnato ai membri quando collegano il loro account|
+| `/settings feeds clean` |  Abilita/Disabilita i messaggi di eliminazione per Stato, Mappe di calore, Classifiche|
+| `/settings economy` |  Tutte le impostazioni economiche tranne le taglie|
+| `/settings bounty` |  Assegna ai tuoi server l'importo predefinito della ricompensa (necessario per abilitare il canale della ricompensa)|
 | `/settings plon` |  Abilita/Disabilita l'uso del  comando `/plon` da parte dei giocatori|
-| `/impostazioni set_plon_prefix` |  Cambia il prefisso in Conteggio canali vocali online dei giocatori|
+| `/settings set_plon_prefix` |  Cambia il prefisso in Conteggio canali vocali online dei giocatori|
 | `/logs autofeed` |  Assegna canale di download automatico dei registri|
+
+<a name="server-styling"></a>
 
 ### Stile
 
 | Comando | Descrizione |
 |---------|-------------|
-| `/Visualizzazione colori legione` | Guarda quali colori abbiamo a disposizione per gli inserti|
-| `/Assegna i colori della legione` | Assegna il colore di incorporamento da visualizzare sugli incorporamenti ovunque non sia presente un colore di incorporamento predefinito|
-| `/impostazioni aggiungi logo` | Aggiungi o rimuovi un logo tramite URL per un server selezionato da visualizzare sugli incorporamenti ovunque sia disponibile uno slot per immagini di riserva|
-| `/impostazioni posizioni` | Impostazioni di posizione per più feed *molte opzioni* (Amministratore)|
+| `/legion colours view` | Guarda quali colori abbiamo a disposizione per gli inserti|
+| `/legion colours assign` | Assegna il colore di incorporamento da visualizzare sugli incorporamenti ovunque non sia presente un colore di incorporamento predefinito|
+| `/settings add logo` | Aggiungi o rimuovi un logo tramite URL per un server selezionato da visualizzare sugli incorporamenti ovunque sia disponibile uno slot per immagini di riserva|
+| `/settings locations` | Impostazioni di posizione per più feed *molte opzioni* (Amministratore)|
+
+<a name="server-naming"></a>
 
 ### Opzioni di rinomina (amministratore)
 
 | Comando | Descrizione |
 |---------|-------------|
-| `/impostazioni rinomina` | Cambia il nome del server nel killfeed|
-| `/modifica dettagli server` | Cambia nome/descrizione del server|
-| `/visualizzazione dettagli server` | Visualizza il nome e la descrizione del server + altri dettagli |
+| `/settings rename` | Cambia il nome del server nel killfeed|
+| `/server details edit` | Cambia nome/descrizione del server|
+| `/server details view` | Visualizza il nome e la descrizione del server + altri dettagli |
+
+<a name="scheduler"></a>
 
 ### Scheduler (solo il danno funziona)
 
 | Comando | Descrizione |
 |---------|-------------|
-| `/pianifica il riavvio del server` | Pianifica il riavvio automatico del server tramite bot. (WIP)|
-| `/programmare l'annullamento dei danni` | Annulla il pianificatore automatico dei danni base (Admin)|
-| `/programma danni abilitati` | Imposta il giorno, l'ora e il fuso orario per l'attivazione del danno base (Admin)|
-| `/programmare i danni disabilitati` | Imposta il giorno, l'ora e il fuso orario in cui disattivare il danno base (Admin)|
+| `/schedule server restarts` | Pianifica il riavvio automatico del server tramite bot. (WIP)|
+| `/schedule damage cancel` | Annulla il pianificatore automatico dei danni base (Admin)|
+| `/schedule damage enabled` | Imposta il giorno, l'ora e il fuso orario per l'attivazione del danno base (Admin)|
+| `/schedule damage disabled` | Imposta il giorno, l'ora e il fuso orario in cui disattivare il danno base (Admin)|
+
+<a name="pve-autoban"></a>
 
 ### Ban automatico della mappa completa
 
 | Comando | Descrizione |
 |---------|-------------|
-| `/impostazioni modalità autoban` | Autoban in caso di uccisione, Autoban in caso di morte, No Autoban (Admin)|
-| `/impostazioni modalità ignora` | Gamertag che possono uccidere quando il ban automatico è attivo (Moderatore)|
+| `/settings mode autoban` | Autoban in caso di uccisione, Autoban in caso di morte, No Autoban (Admin)|
+| `/settings mode ignore` | Gamertag che possono uccidere quando il ban automatico è attivo (Moderatore)|
+
+<a name="shoppi-config"></a>
 
 ### Trader/Shoppi (Trader + Moderatore + Amministratore + Fondatore + Proprietario) (BUGGATO IN QUESTO MOMENTO)
 
@@ -120,9 +148,11 @@ Benvenuto nel **Wiki di Legion Killfeed**, la tua risorsa di riferimento per com
 | `/shoppi admin location` | Imposta la posizione del commerciante per gli oggetti da generare o disabilitare per consentirli ovunque|
 | `/shoppi admin status` | Visualizza lo stato di Shoppi, gli ordini in sospeso, ecc|
 | `/shoppi config start` | Invia i file di configurazione per il trader che sarà presto |
-| `/shoppi configurazione configurazione` | Imposta la configurazione (richiede un file) e assegna i canali per il trader|
-| `/shoppi config colore` | Imposta il colore degli inserti|
-| `/shoppi config si riavvia` | Imposta il tempo tra i riavvii e se il bot si riavvia o meno|
+| `/shoppi config setup` | Imposta la configurazione (richiede un file) e assegna i canali per il trader|
+| `/shoppi config colour` | Imposta il colore degli inserti|
+| `/shoppi config restarts` | Imposta il tempo tra i riavvii e se il bot si riavvia o meno|
+
+<a name="types-editing"></a>
 
 ### Types.xml Modifica dei file
 
@@ -130,205 +160,245 @@ Benvenuto nel **Wiki di Legion Killfeed**, la tua risorsa di riferimento per com
 |---------|-------------|
 | `/types local validate` | Convalida file XML locale (file locale, non sul server)|
 | `/types local boost` | Aumento di massa di tutti i nominali e minuti a un importo 'x', ad esempio, aumento da 100 a 1000 (file locale, non sul server)|
-| `/types modifica locale` | Modifica in blocco del file di Types.XML locale per categoria, tag, utilizzo o valore. (File locale, non sul server)|
-| `/tipi potenziamento del server` | Aumento di massa di tutti i nominali e minuti a un importo 'x', ad esempio, aumento da 100 a 1000 (codice server live)|
-| `/aggiornamenti` | Confronta i tuoi file con l'ultima versione di github e ottieni un elenco di elementi mancanti dai tuoi file (utile per gli aggiornamenti)|
+| `/types local edit` | Modifica in blocco del file di Types.XML locale per categoria, tag, utilizzo o valore. (File locale, non sul server)|
+| `/types server boost` | Aumento di massa di tutti i nominali e minuti a un importo 'x', ad esempio, aumento da 100 a 1000 (codice server live)|
+| `/updates` | Confronta i tuoi file con l'ultima versione di github e ottieni un elenco di elementi mancanti dai tuoi file (utile per gli aggiornamenti)|
 
 ---
+
+<a name="staff"></a>
 
 ### Personale
 
 | Comando | Descrizione |
 |---------|-------------|
 | `/admin getid` | Ottieni l'ID di un membro (solitamente utilizzato per gli sviluppatori)|
-| `/admin cerca` | Cerca un gamertag o un membro|
+| `/admin search` | Cerca un gamertag o un membro|
 | `/admin plocs` | Posizioni attuali dei giocatori online|
-| `/collegamento forzato dell'amministratore` | Forza il collegamento della discordia di qualcuno al suo gamertag|
-| `/admin forza il collegamento` | Forza lo scollegamento di un membro della discordia dal loro gamertag|
-| `/danno base` | Attiva/disattiva i danni alla base e al contenitore sul tuo server |
-| «/car_wipe» | Questo comando esegue una cancellazione dell'auto, il server si riavvia due volte|
-| `/ultime località` | Ultime 20 posizioni per un gamertag|
+| `/admin force link` | Forza il collegamento della discordia di qualcuno al suo gamertag|
+| `/admin force unlink` | Forza lo scollegamento di un membro della discordia dal loro gamertag|
+| `/base damage` | Attiva/disattiva i danni alla base e al contenitore sul tuo server |
+| `/car_wipe` | Questo comando esegue una cancellazione dell'auto, il server si riavvia due volte|
+| `/last locations` | Ultime 20 posizioni per un gamertag|
 | `/legion embed` | Invio di un messaggio in un incorporamento (deve contenere meno di 4000 caratteri)|
-| `/logs scarica corrente` | Scarica il file di registro corrente|
-| `/logs download uccide` | Scarica il file di registro delle uccisioni attuali|
-| `/logs scarica tutto` | Scarica tutti i file di registro|
+| `/logs download current` | Scarica il file di registro corrente|
+| `/logs download kills` | Scarica il file di registro delle uccisioni attuali|
+| `/logs download all` | Scarica tutti i file di registro|
 | `/status` | Ottenere l'ultimo riavvio e lo stato di tutti i server|
+
+<a name="economy"></a>
 
 ### Economia
 
 | Comando | Descrizione |
 |---------|-------------|
 | `/economy amoney user` | Consente a un amministratore di dare o rimuovere denaro dall'account di un utente.|
-| `/economia amoney all` | Consente a un amministratore di dare o rimuovere denaro da tutti gli account collegati.|
-| `/Ripristino dell'economia e dei soldi` | Consente a un amministratore di cancellare denaro.|
-| `/economia amoney default` | Consente a un amministratore di assegnare saldi predefiniti.|
+| `/economy amoney all` | Consente a un amministratore di dare o rimuovere denaro da tutti gli account collegati.|
+| `/economy amoney reset` | Consente a un amministratore di cancellare denaro.|
+| `/economy amoney default` | Consente a un amministratore di assegnare saldi predefiniti.|
+
+<a name="file-editing"></a>
 
 ### Modifica dei file
 
 | Comando | Descrizione |
 |---------|-------------|
-| `/modifica del gameplay` | Modifica il file cfggameplay.json per il server selezionato (Aggiungi o Rimuovi) genera file di ingranaggi/generatori di oggetti nel file cfggameplay.json|
-| `/admin spawner aggiunge` | Aggiungi oggetti per spawnare tramite Events.xml e CfgEventSpawns.xml|
+| `/gameplay edit` | Modifica il file cfggameplay.json per il server selezionato (Aggiungi o Rimuovi) genera file di ingranaggi/generatori di oggetti nel file cfggameplay.json|
+| `/admin spawner add` | Aggiungi oggetti per spawnare tramite Events.xml e CfgEventSpawns.xml|
 | `/admin spawner remove` | Rimuovi gli oggetti dallo spawn tramite Events.xml e CfgEventSpawns.xml|
-| `/genera teleporti` | Posiziona 2 oggetti separati dove vuoi che sia la posizione del teletrasporto e la posizione sicura|
-| `/genera qrcode` | Fornisci un URL, le coordinate e seleziona l'orientamento della bussola per ottenere un cartello con codice QR scansionabile nel gioco |
+| `/generate teleports` | Posiziona 2 oggetti separati dove vuoi che sia la posizione del teletrasporto e la posizione sicura|
+| `/generate qrcode` | Fornisci un URL, le coordinate e seleziona l'orientamento della bussola per ottenere un cartello con codice QR scansionabile nel gioco |
+
+<a name="nitrado-interface"></a>
 
 ### L'interfaccia web di Nitrado
 
 | Comando | Descrizione |
 |---------|-------------|
-| `/aggiornamento interfaccia web` | Opzioni di aggiornamento sull'interfaccia web di Nitrado|
-| `/elenco delle attività dell'interfaccia web` | Visualizza i tuoi server Attività automatizzate gestite da Nitrado|
-| `/attività di interfaccia web aggiungi` | Aggiungi le attività automatizzate gestite da Nitrado|
+| `/webinterface update` | Opzioni di aggiornamento sull'interfaccia web di Nitrado|
+| `/webinterface tasks list` | Visualizza i tuoi server Attività automatizzate gestite da Nitrado|
+| `/webinterface tasks add` | Aggiungi le attività automatizzate gestite da Nitrado|
 | `/webinterface tasks delete` | Elimina le attività automatizzate gestite da Nitrado dal tuo server|
-| `/caricamento dell'interfaccia web` | Carica il file nella cartella sul tuo server|
-| `/download dell'interfaccia web` | Scarica il file da qualsiasi cartella sul tuo server|
-| `/riavvio della legione` | Riavvia il tuo server|
-| `/legione fermarsi` | Arresta il tuo server|
-| `/legione rimuovi` | Rimuovi il file di arresto/riavvio|
+| `/webinterface upload` | Carica il file nella cartella sul tuo server|
+| `/webinterface download` | Scarica il file da qualsiasi cartella sul tuo server|
+| `/legion restart` | Riavvia il tuo server|
+| `/legion stop` | Arresta il tuo server|
+| `/legion remove` | Rimuovi il file di arresto/riavvio|
 | `/legion restartloop` | Interrompi un ciclo di riavvio per il tuo server|
+
+<a name="base-radar-admin"></a>
 
 ### Radar di base
 
 | Comando | Descrizione |
 |---------|-------------|
-| `/base radar aggiungi` | Crea un radar di base per il server selezionato|
-| `/base radar modifica` | Modifica di un radar di base per il server selezionato|
-| `/base radar cancella` | Eliminazione di un radar di base dal server selezionato|
-| `/elenco radar di base` | Elenca i radar di base per il server selezionato|
+| `/base radar add` | Crea un radar di base per il server selezionato|
+| `/base radar edit` | Modifica di un radar di base per il server selezionato|
+| `/base radar delete` | Eliminazione di un radar di base dal server selezionato|
+| `/base radar list` | Elenca i radar di base per il server selezionato|
+
+<a name="shoppi"></a>
 
 ### Commerciante/Negozio
 
 | Comando | Descrizione |
 |---------|-------------|
-| `/shoppi modalità` | Abilita/Disabilita l'uso di Shoppi Auto Trader|
+| `/shoppi mode` | Abilita/Disabilita l'uso di Shoppi Auto Trader|
 | `/shoppi items` | Invia dettagli dell'articolo, allegati, munizioni, caricatori|
-| `/shoppi prezzi` | Invia i prezzi al canale trader|
+| `/shoppi pricing` | Invia i prezzi al canale trader|
+
+<a name="heatmaps"></a>
 
 ### Mappe di calore
 
 | Comando | Descrizione |
 |---------|-------------|
-| `/heatmap uccide` |  Il PVP uccide la mappa di calore|
-| `/heatmap Danno` |  Mappa termica dei danni PVP|
-| `/heatmap Posizioni` |  Mappa di calore delle posizioni dei giocatori|
+| `/heatmap Kills` |  Il PVP uccide la mappa di calore|
+| `/heatmap Damage` |  Mappa termica dei danni PVP|
+| `/heatmap Locations` |  Mappa di calore delle posizioni dei giocatori|
 | `/heatmap Pinmap` |  Mappa precisa delle posizioni dei giocatori|
-| `/heatmap Utilizzo di Nitrado` |  Utilizzo CPU/RAM|
+| `/heatmap Nitrado Usage` |  Utilizzo CPU/RAM|
 
 ---
 
 ### Guardiano (+Moderatore +Proprietario +Fondatore)
 
+<a name="gatekeeper"></a>
+
 ### Varie
 
 | Comando | Descrizione |
 |---------|-------------|
-| `/aggiungi info_whitelist` | Nessuna descrizione fornita.|
-| `/aggiungi upload_whitelist` | Carica un file per aggiungere gamertag alla whitelist|
+| `/add info_whitelist` | Nessuna descrizione fornita.|
+| `/add upload_whitelist` | Carica un file per aggiungere gamertag alla whitelist|
 | `/remove rebuild_whitelist` | Ricostruisci la whitelist|
+
+<a name="banning"></a>
 
 ### Divieto
 
 | Comando | Descrizione |
 |---------|-------------|
-| `/aggiungi ban` | Vieta gamertag/gamertag|
-| `/rimuovi il divieto` | Sblocca gamertag/gamertag|
-| `/visualizza i divieti` | Visualizza la lista delle banlist|
+| `/add ban` | Vieta gamertag/gamertag|
+| `/remove ban` | Sblocca gamertag/gamertag|
+| `/view bans` | Visualizza la lista delle banlist|
+
+<a name="whitelisting"></a>
 
 ### Lista bianca
 
 | Comando | Descrizione |
 |---------|-------------|
-| `/aggiungi whitelist` | Whitelist gamertag/gamertag|
-| `/rimuovi whitelist` | Sblocca gamertag/gamertag|
-| `/visualizza whitelist` | Visualizza Whitelist|
+| `/add whitelist` | Whitelist gamertag/gamertag|
+| `/remove whitelist` | Sblocca gamertag/gamertag|
+| `/view whitelist` | Visualizza Whitelist|
+
+<a name="priority"></a>
 
 ### Priorità
 
 | Comando | Descrizione |
 |---------|-------------|
-| `/aggiungi priorità` | Dai la priorità a gamertag/gamertag|
-| `/rimuovi priorità` | Gamertag non prioritario/gamertag|
-| `/visualizza priorità` | Visualizza l'elenco delle priorità|
+| `/add priority` | Dai la priorità a gamertag/gamertag|
+| `/remove priority` | Gamertag non prioritario/gamertag|
+| `/view priority` | Visualizza l'elenco delle priorità|
 
 ---
+
+<a name="general"></a>
 
 ### Generale (non sono necessarie permanenti)
 
 | Comando | Descrizione |
 |---------|-------------|
-| `/iscriviti` | Prezzo dell'abbonamento Legion Killfeed Premium|
-| `/aiuto` | Seleziona una categoria per visualizzare i comandi della guida|
+| `/subscribe` | Prezzo dell'abbonamento Legion Killfeed Premium|
+| `/help` | Seleziona una categoria per visualizzare i comandi della guida|
 | `/info` | Informazioni sul bot|
-| `/killfeed annuncio` | Pubblicità Legion Killfeed|
-| `/killfeed supporto` | Ricevi un invito discord al discord Support di Legion Killfeed|
+| `/killfeed advert` | Pubblicità Legion Killfeed|
+| `/killfeed support` | Ricevi un invito discord al discord Support di Legion Killfeed|
 | `/bug` | Invia una segnalazione di bug agli sviluppatori|
-| `/combattere` | Sfida un utente a combattere, il perdente sarà scaduto.|
+| `/fight` | Sfida un utente a combattere, il perdente sarà scaduto.|
 | `/godmode` | Un falso comando "God Mode" per i lol|
 | `/plon` | Giocatori online (la risposta è lenta per la precisione)|
-| `/localizza` | DM ha collegato il giocatore la sua ultima posizione registrata|
-| `/ultimo riavvio` | Ottieni online l'ultimo riavvio, il prossimo riavvio e i giocatori attuali |
+| `/locate` | DM ha collegato il giocatore la sua ultima posizione registrata|
+| `/last restart` | Ottieni online l'ultimo riavvio, il prossimo riavvio e i giocatori attuali |
+
+<a name="stats"></a>
 
 ### Statistiche
 
 | Comando | Descrizione |
 |---------|-------------|
-| `/globale` | Classifiche globali|
+| `/global` | Classifiche globali|
 | `/leaderboard` | Classifica del server|
-| `/collegamento` | Collega la tua discordia al tuo gamertag|
-| `/scollega` | Scollega la tua discordia dal tuo gamertag|
+| `/link` | Collega la tua discordia al tuo gamertag|
+| `/unlink` | Scollega la tua discordia dal tuo gamertag|
 | `/stats` | Ottieni statistiche per il server selezionato|
-| `/mio` | Ottieni statistiche per il server selezionato|
+| `/mine` | Ottieni statistiche per il server selezionato|
+
+<a name="submit"></a>
 
 ### Contributi
 
 | Comando | Descrizione |
 |---------|-------------|
-| `/legion invia suggerimento` | Invia un suggerimento/richiesta di funzionalità killfeed al discord di Legion|
-| `/legione sottometti arrosto` | Invia "Death Roasts" per gli insulti delle vittime alla discordia di Legion|
+| `/legion submit suggestion` | Invia un suggerimento/richiesta di funzionalità killfeed al discord di Legion|
+| `/legion submit roast` | Invia `Death Roasts` per gli insulti delle vittime alla discordia di Legion|
+
+<a name="trader"></a>
 
 ### Shoppi/Trader (Comandi del giocatore) BUGGATO IN QUESTO MOMENTO
 
 | Comando | Descrizione |
 |---------|-------------|
-| `/shoppi carrello aggiungi` | Aggiungi articoli al carrello prima del checkout|
-| `/shoppi carrello clear` | Rimuovi articoli/articoli dal carrello prima del checkout|
-| `/shoppi visualizzazione carrello` | Visualizza gli articoli nel carrello prima del checkout|
-| `/shoppi checkout carrello` | Checkout con carrello (Paga e carica json)|
-| `/shoppi consegna` | Imposta le coordinate per gli oggetti da generare|
+| `/shoppi cart add` | Aggiungi articoli al carrello prima del checkout|
+| `/shoppi cart clear` | Rimuovi articoli/articoli dal carrello prima del checkout|
+| `/shoppi cart view` | Visualizza gli articoli nel carrello prima del checkout|
+| `/shoppi cart checkout` | Checkout con carrello (Paga e carica json)|
+| `/shoppi delivery` | Imposta le coordinate per gli oggetti da generare|
+
+<a name="base-ignore"></a>
 
 ### Base Ignore (Proprietario della Base e Moderatori+)
 
 | Comando | Descrizione |
 |---------|-------------|
-| `/base ignora aggiungi` | Aggiungere un gamertag all'elenco di base del radar ignorato|
-| `/base ignora rimuovi` | Rimozione di un gamertag dall'elenco dei radar ignorati di base|
-| `/base ignora informazioni` | Elenca le informazioni sul radar di base del tuo canale attuale.|
+| `/base ignore add` | Aggiungere un gamertag all'elenco di base del radar ignorato|
+| `/base ignore remove` | Rimozione di un gamertag dall'elenco dei radar ignorati di base|
+| `/base ignore info` | Elenca le informazioni sul radar di base del tuo canale attuale.|
+
+<a name="money"></a>
 
 ### Denaro (deve essere nel canale economico)
 
 | Comando | Descrizione |
 |---------|-------------|
-| `/aiuto all'economia` | Visualizza l'elenco dei comandi e una breve descrizione.|
-| `/classifica dell'economia` | Classifica Economia (solo per i membri collegati)|
+| `/economy help` | Visualizza l'elenco dei comandi e una breve descrizione.|
+| `/economy leaderboard` | Classifica Economia (solo per i membri collegati)|
+
+<a name="banking"></a>
 
 ### Operazioni bancarie (membri collegati)
 
 | Comando | Descrizione |
 |---------|-------------|
-| `/paga` | Paga qualcuno (deve aver giocato al server)|
-| «/ritiro» | Preleva denaro dalla banca del tuo server di riferimento|
-| `/deposito` | Deposita denaro sulla tua banca|
+| `/pay` | Paga qualcuno (deve aver giocato al server)|
+| `/withdraw` | Preleva denaro dalla banca del tuo server di riferimento|
+| `/deposit` | Deposita denaro sulla tua banca|
 | `/bal` | Controlla il tuo saldo|
+
+<a name="earning"></a>
 
 ### Guadagnare (Membri Collegati)
 
 | Comando | Descrizione |
 |---------|-------------|
-| `/giornaliero` | Richiedi la tua ricompensa giornaliera|
-| `/pesce` | Vai a pescare per guadagnare soldi|
-| `/lavoro` | Lavora per guadagnare soldi|
+| `/daily` | Richiedi la tua ricompensa giornaliera|
+| `/fish` | Vai a pescare per guadagnare soldi|
+| `/work` | Lavora per guadagnare soldi|
 | `/rob` | Deruba fino al 50% di denaro da un altro utente|
+
+<a name="gambling"></a>
 
 ### Giochi d'azzardo (Membri collegati)
 
@@ -340,12 +410,14 @@ Benvenuto nel **Wiki di Legion Killfeed**, la tua risorsa di riferimento per com
 | `/blackjack` | Gioca a blackjack|
 | `/diceroll` | Gioca a un gioco di lancio di dadi|
 
+<a name="bounties"></a>
+
 ### Taglie (devono essere nel canale economico)
 
 | Comando | Descrizione |
 |---------|-------------|
 | `/bounty add` | Aggiungi una taglia a qualcuno|
-| `/vista taglie` | Visualizza l'elenco delle taglie dei server|
+| `/bounty view` | Visualizza l'elenco delle taglie dei server|
 | `/bounty pay` | Paga una taglia, tua o di qualcun altro|
 
 ---
@@ -433,10 +505,10 @@ Benvenuto nel **Wiki di Legion Killfeed**, la tua risorsa di riferimento per com
 ---
 
 **Q: Il mio server ha esaurito il tempo, come faccio a riattivare il killfeed?**<br>
-**A: Attualmente, devi fare `/setup token` poi `/setup activate` per riattivarlo**
+**A: Attualmente, devi fare `think` poi `think` per riattivarlo**
 
 > [!NOTE]
-> Il  comando `/setup new` non lo aggiungerà più poiché è stato abusato per aggirare il pagamento dell'abbonamento.
+> Il  comando `/setup token` non lo aggiungerà più poiché è stato abusato per aggirare il pagamento dell'abbonamento.
 ---
 
 **Q: Perché uno dei miei membri è stato inserito nella lista nera del bot?**<br>
@@ -467,7 +539,7 @@ Benvenuto nel **Wiki di Legion Killfeed**, la tua risorsa di riferimento per com
 **Q: Come si configura il sistema di ticket?**<br>
 **A: Il sistema di ticket si elimina automaticamente se non è completamente configurato correttamente, una volta terminato:**
 
-- `/tickets setup panel` & `/tickets setup welcome` & `/ticket setup style` fai `/tickets setup finish'
+- `/setup activate` & `/setup activate` & `/setup activate` fai `/setup activate`
 >
 > - il bot creerà un:
 > - categoria
@@ -536,7 +608,7 @@ Inoltre, puoi personalizzare gli incorporamenti del killfeed con il logo del tuo
 ---
 
 **Q: Come faccio a configurare il Killfeed di Legion sul mio server DayZ?**<br>
-**A:** La configurazione di [Legion Killfeed](https://killfeed.co) è programmata in modo avanzato per essere estremamente semplice purché vengano seguiti i passaggi. Dopo esserti abbonato al servizio e aver collegato il tuo account discord al tuo [account Ko-Fi](https://ko-fi.com/Discord/Settings), il bot discord di Ko-Fi ti aggiungerà un ruolo in [Discord di Legion](https://discord.gg/LegionKillfeed) che verrà rilevato da **Legion** che attiverà il `/setup token` per il tuo account e riceverai un DM con una guida dettagliata alla configurazione. Il processo di configurazione è semplice, sono solo due comandi e il bot fa la maggior parte del lavoro.
+**A:** La configurazione di [Legion Killfeed](https://killfeed.co) è programmata in modo avanzato per essere estremamente semplice purché vengano seguiti i passaggi. Dopo esserti abbonato al servizio e aver collegato il tuo account discord al tuo [account Ko-Fi](https://ko-fi.com/Discord/Settings), il bot discord di Ko-Fi ti aggiungerà un ruolo in [Discord di Legion](https://discord.gg/LegionKillfeed) che verrà rilevato da **Legion** che attiverà il `/setup new` per il tuo account e riceverai un DM con una guida dettagliata alla configurazione. Il processo di configurazione è semplice, sono solo due comandi e il bot fa la maggior parte del lavoro.
 
 > [!WARNING]
 > Devi assicurarti di collegare assolutamente, al 100% il tuo [account discord al tuo account Ko-Fi](https://ko-fi.com/Discord/Settings), questo passaggio viene spesso perso.
