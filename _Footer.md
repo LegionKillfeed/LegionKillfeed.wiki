@@ -1,4 +1,2 @@
-| [Español](_ES) | [Français](_FR) | [Deutsch](_DE) | [عربي](_AE) | [Русский](_RU) | [Italian](_IT) | [![LegionKillfeed](https://killfeed.co/a/i/lkb.png)](https://killfeed.co) | [Jump to top](#legion-killfeed-wiki) | [Jump to top of FAQs](#faqs) |
-|---------|-------------|-------------|-------------|-------------|-------------|-------------|-------------|-------------|
-
-
+| [English](https://github.com/LegionKillfeed/LegionKillfeed/wiki/English) | [Español](https://github.com/LegionKillfeed/LegionKillfeed/wiki/Spanish) | [Deutsch](https://github.com/LegionKillfeed/LegionKillfeed/wiki/German) | [Français](https://github.com/LegionKillfeed/LegionKillfeed/wiki/French) | [عربي](https://github.com/LegionKillfeed/LegionKillfeed/wiki/Arabic) | [Русский](https://github.com/LegionKillfeed/LegionKillfeed/wiki/Russian) | [Italian](https://github.com/LegionKillfeed/LegionKillfeed/wiki/Italian) | [![LegionKillfeed](https://killfeed.co/a/i/lkb.png)](https://killfeed.co) |
+|-------------|-------------|-------------|-------------|-------------|-------------|-------------|-------------|
