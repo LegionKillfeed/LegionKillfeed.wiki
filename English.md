@@ -2,12 +2,16 @@
 
 Welcome to the **Legion Killfeed Wiki**, your go-to resource for understanding and utilizing all features of the bot. Here, you will find documentation on commands, setup guides, FAQs, and more.
 
+<a name="getting-started"></a>
+
 ## Getting Started
 
 - [How to Set Up the Bot](#how-to-set-up-the-bot)
 - [FAQs & Tips](#faqs)
 
 ---
+
+<a name="how-to-setup-bot"></a>
 
 ### How to set up the bot
 
@@ -27,11 +31,17 @@ Welcome to the **Legion Killfeed Wiki**, your go-to resource for understanding a
 - Copy token and use `/setup token NITRADO_TOKEN`
 - If token is successful do `/setup channels` and the bot explains the rest.
 
+<a name="bot-invite"></a>
+
 ### [`Bot Invite`](https://discord.com/oauth2/authorize?client_id=1122337769008680971 "Click to add bot to your server")
 
 ---
 
+<a name="commands"></a>
+
 ## Commands
+
+<a name="subscriber-only"></a>
 
 ### Subscriber Only
 
@@ -39,6 +49,8 @@ Welcome to the **Legion Killfeed Wiki**, your go-to resource for understanding a
 |---------|-------------|
 | `/reset stats player` | Wipe a player stats. [WARNING: This can't be undone!!!]|
 | `/reset stats server` | Wipe a servers stats. [WARNING: This can't be undone!!!]|
+
+<a name="subscriber-setup"></a>
 
 ### Setup
 
@@ -48,6 +60,8 @@ Welcome to the **Legion Killfeed Wiki**, your go-to resource for understanding a
 | `/setup channels` |  Automated set up (channel creation + channel perms) required to activate killfeed (TOKEN USER ONLY)|
 | `/setup activate` |  Switch killfeed process back on if for any reason it's been switched off by the bot. (TOKEN USER ONLY)|
 | `/set discord` |  Assign discord server (TOKEN USER ONLY)|
+
+<a name="subscriber-additional"></a>
 
 ### Additional Settings
 
@@ -60,11 +74,15 @@ Welcome to the **Legion Killfeed Wiki**, your go-to resource for understanding a
 
 ---
 
+<a name="admin"></a>
+
 ### Admin
 
 | Command | Description |
 |---------|-------------|
 | `/admin tracker` | Track command usage|
+
+<a name="killfeed-settings"></a>
 
 ### Settings for Killfeed (Admin)
 
@@ -80,6 +98,8 @@ Welcome to the **Legion Killfeed Wiki**, your go-to resource for understanding a
 | `/settings set_plon_prefix` |  change the prefix to the players online voice channel count|
 | `/logs autofeed` |  Assign Auto Download Logs Channel|
 
+<a name="server-styling"></a>
+
 ### Styling
 
 | Command | Description |
@@ -89,6 +109,8 @@ Welcome to the **Legion Killfeed Wiki**, your go-to resource for understanding a
 | `/settings add logo` | Add or remove a logo via URL for a selected server to be displayed on embeds where-ever there is a spare image slot available|
 | `/settings locations` | Location settings for multiple feeds *a lot of options* (Admin)|
 
+<a name="server-naming"></a>
+
 ### Rename Options (Admin)
 
 | Command | Description |
@@ -96,6 +118,8 @@ Welcome to the **Legion Killfeed Wiki**, your go-to resource for understanding a
 | `/settings rename` | Change the server's name in the killfeed|
 | `/server details edit` | Change server's name/description|
 | `/server details view` | View server's name & description + other details|
+
+<a name="scheduler"></a>
 
 ### Scheduler (Only Damage Working)
 
@@ -106,12 +130,16 @@ Welcome to the **Legion Killfeed Wiki**, your go-to resource for understanding a
 | `/schedule damage enabled` | Set the day, time and timezone for base damage to be turned on (Admin)|
 | `/schedule damage disabled` | Set the day, time and timezone for base damage to be turned off (Admin)|
 
+<a name="pve-autoban"></a>
+
 ### Full Map Auto Ban
 
 | Command | Description |
 |---------|-------------|
 | `/settings mode autoban` | Autoban on Kill, Autoban on Death, No Autoban (Admin)|
 | `/settings mode ignore` | Gamertags that are allowed to kill when autoban is on (Moderator)|
+
+<a name="shoppi-config"></a>
 
 ### Trader/Shoppi (Trader + Moderator + Admin + Founder + Owner) (BUGGED RIGHT NOW)
 
@@ -124,6 +152,8 @@ Welcome to the **Legion Killfeed Wiki**, your go-to resource for understanding a
 | `/shoppi config colour` | Set colour of embeds|
 | `/shoppi config restarts` | Set time between restarts and whether bot restarts or not|
 
+<a name="types-editing"></a>
+
 ### Types.xml File Editing
 
 | Command | Description |
@@ -135,6 +165,8 @@ Welcome to the **Legion Killfeed Wiki**, your go-to resource for understanding a
 | `/updates` | Compare your files with the latest github version and get a list of missing items from your files (useful for updates)|
 
 ---
+
+<a name="staff"></a>
 
 ### Staff
 
@@ -154,6 +186,8 @@ Welcome to the **Legion Killfeed Wiki**, your go-to resource for understanding a
 | `/logs download all` | Download All Logfiles|
 | `/status` | Get the last restart and status of all servers|
 
+<a name="economy"></a>
+
 ### Economy
 
 | Command | Description |
@@ -162,6 +196,8 @@ Welcome to the **Legion Killfeed Wiki**, your go-to resource for understanding a
 | `/economy amoney all` | Allows an admin to give or remove money from all linked accounts.|
 | `/economy amoney reset` | Allows an admin to wipe money on.|
 | `/economy amoney default` | Allows an admin to assign default balances.|
+
+<a name="file-editing"></a>
 
 ### File Editing
 
@@ -172,6 +208,8 @@ Welcome to the **Legion Killfeed Wiki**, your go-to resource for understanding a
 | `/admin spawner remove` | Remove items from spawn via Events.xml & CfgEventSpawns.xml|
 | `/generate teleports` | Place 2 separate items where you want the teleport location to be and the safe location to be|
 | `/generate qrcode` | Supply a URL, coords and select your compass orientation to get an in-game scannable QR Code Sign|
+
+<a name="nitrado-interface"></a>
 
 ### Nitrado's Webinterface
 
@@ -188,6 +226,8 @@ Welcome to the **Legion Killfeed Wiki**, your go-to resource for understanding a
 | `/legion remove` | Remove stop/restart file|
 | `/legion restartloop` | Break a restart loop for your server|
 
+<a name="base-radar-admin"></a>
+
 ### Base Radar
 
 | Command | Description |
@@ -197,6 +237,8 @@ Welcome to the **Legion Killfeed Wiki**, your go-to resource for understanding a
 | `/base radar delete` | Delete a base radar from your selected server|
 | `/base radar list` | List base radars for your selected server|
 
+<a name="shoppi"></a>
+
 ### Trader/Shoppi
 
 | Command | Description |
@@ -204,6 +246,8 @@ Welcome to the **Legion Killfeed Wiki**, your go-to resource for understanding a
 | `/shoppi mode` | Enable/Disable the use of Shoppi Auto Trader|
 | `/shoppi items` | Sends item details, attachments, ammo, mags|
 | `/shoppi pricing` | Sends pricing to trader channel|
+
+<a name="heatmaps"></a>
 
 ### Heatmaps
 
@@ -219,6 +263,8 @@ Welcome to the **Legion Killfeed Wiki**, your go-to resource for understanding a
 
 ### Gatekeeper (+Moderator +Owner +Founder)
 
+<a name="gatekeeper"></a>
+
 ### Misc
 
 | Command | Description |
@@ -226,6 +272,8 @@ Welcome to the **Legion Killfeed Wiki**, your go-to resource for understanding a
 | `/add info_whitelist` | No description provided.|
 | `/add upload_whitelist` | Upload a file to add gamertags to the whitelist|
 | `/remove rebuild_whitelist` | Rebuild Whitelist|
+
+<a name="banning"></a>
 
 ### Banning
 
@@ -235,6 +283,8 @@ Welcome to the **Legion Killfeed Wiki**, your go-to resource for understanding a
 | `/remove ban` | Unban gamertag/gamertags|
 | `/view bans` | View banlist|
 
+<a name="whitelisting"></a>
+
 ### Whitelisting
 
 | Command | Description |
@@ -242,6 +292,8 @@ Welcome to the **Legion Killfeed Wiki**, your go-to resource for understanding a
 | `/add whitelist` | Whitelist gamertag/gamertags|
 | `/remove whitelist` | Unwhitelist gamertag/gamertags|
 | `/view whitelist` | View Whitelist|
+
+<a name="priority"></a>
 
 ### Priority
 
@@ -252,6 +304,8 @@ Welcome to the **Legion Killfeed Wiki**, your go-to resource for understanding a
 | `/view priority` | View priority list|
 
 ---
+
+<a name="general"></a>
 
 ### General (No Perms Needed)
 
@@ -269,6 +323,8 @@ Welcome to the **Legion Killfeed Wiki**, your go-to resource for understanding a
 | `/locate` | DM linked player their last logged location|
 | `/last restart` | Get the last restart, next restart and current players online|
 
+<a name="stats"></a>
+
 ### Stats
 
 | Command | Description |
@@ -280,12 +336,16 @@ Welcome to the **Legion Killfeed Wiki**, your go-to resource for understanding a
 | `/stats` | Get stats for your selected server|
 | `/mine` | Get stats for your selected server|
 
+<a name="submit"></a>
+
 ### Submissions
 
 | Command | Description |
 |---------|-------------|
 | `/legion submit suggestion` | Send a killfeed suggestion/feature request to Legion's discord|
 | `/legion submit roast` | Submit `Death Roasts` for victim insults to Legion's discord|
+
+<a name="trader"></a>
 
 ### Shoppi/Trader (Player Commands) BUGGED RIGHT NOW
 
@@ -297,6 +357,8 @@ Welcome to the **Legion Killfeed Wiki**, your go-to resource for understanding a
 | `/shoppi cart checkout` | Checkout with cart (Pay & Upload json)|
 | `/shoppi delivery` | Set coords for items to spawn|
 
+<a name="base-ignore"></a>
+
 ### Base Ignore (Base Owner & Moderators+)
 
 | Command | Description |
@@ -305,12 +367,16 @@ Welcome to the **Legion Killfeed Wiki**, your go-to resource for understanding a
 | `/base ignore remove` | Remove a gamertag from the base radar ignore list|
 | `/base ignore info` | List base radar info your current channel's base radar.|
 
+<a name="money"></a>
+
 ### Money (Must be in economy channel)
 
 | Command | Description |
 |---------|-------------|
 | `/economy help` | View the list of command and a brief description.|
 | `/economy leaderboard` | Economy leaderboard (Linked members only)|
+
+<a name="banking"></a>
 
 ### Banking (Linked Members)
 
@@ -321,6 +387,8 @@ Welcome to the **Legion Killfeed Wiki**, your go-to resource for understanding a
 | `/deposit` | Deposit money to your bank|
 | `/bal` | Check your balance|
 
+<a name="earning"></a>
+
 ### Earning (Linked Members)
 
 | Command | Description |
@@ -329,6 +397,8 @@ Welcome to the **Legion Killfeed Wiki**, your go-to resource for understanding a
 | `/fish` | Go fishing to earn money|
 | `/work` | Work to earn money|
 | `/rob` | Rob up to 50 percentage of cash from another user|
+
+<a name="gambling"></a>
 
 ### Gambling (Linked Members)
 
@@ -339,6 +409,8 @@ Welcome to the **Legion Killfeed Wiki**, your go-to resource for understanding a
 | `/rps` | Play a game of rock-paper-scissors|
 | `/blackjack` | Play a game of blackjack|
 | `/diceroll` | Play a dice roll game|
+
+<a name="bounties"></a>
 
 ### Bounties (Must be in economy channel)
 
@@ -463,6 +535,8 @@ Welcome to the **Legion Killfeed Wiki**, your go-to resource for understanding a
 > [!NOTE]
 > If everything is active but you're still getting the error, like for example, from a command, it could be you're not in the assigned channel for those commands, the subscribe message is a fallback response on some commands, we are updating these to be accurate to the error.
 ---
+
+<!--#Tickets -->
 
 **Q: How do I setup the ticket system?**<br>
 **A: The ticket system auto-deletes if not fully setup correctly, Once you've done:**
