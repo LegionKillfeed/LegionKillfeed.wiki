@@ -2,7 +2,12 @@
 
 Welcome to the **Legion Killfeed Wiki**, your go-to resource for understanding and utilizing all features of Legion Killfeed to get the most out of the bot and your server. Below is the index of all available sections categorized by language.
 
-[![Legion Killfeed](https://killfeed.co/a/i/lkb.png)](Home)
+<details>
+<summary>
+
+![Legion Killfeed](https://killfeed.co/a/i/lkb.png)
+
+</summary>
 
 <details>
 <summary>
@@ -198,12 +203,25 @@ Welcome to the **Legion Killfeed Wiki**, your go-to resource for understanding a
   - [تحرير الملفات](https://github.com/LegionKillfeed/LegionKillfeed/wiki/Arabic/#file-editing)
 
 </details>
+</details>
 
----
 
 | [English](https://github.com/LegionKillfeed/LegionKillfeed/wiki/English) | [Español](https://github.com/LegionKillfeed/LegionKillfeed/wiki/Spanish) | [Deutsch](https://github.com/LegionKillfeed/LegionKillfeed/wiki/German) | [Français](https://github.com/LegionKillfeed/LegionKillfeed/wiki/French) | [عربي](https://github.com/LegionKillfeed/LegionKillfeed/wiki/Arabic) | [Русский](https://github.com/LegionKillfeed/LegionKillfeed/wiki/Russian) | [Italian](https://github.com/LegionKillfeed/LegionKillfeed/wiki/Italian) |
 |-------------|-------------|-------------|-------------|-------------|-------------|-------------|
 | [Commands](https://github.com/LegionKillfeed/LegionKillfeed/wiki/English#commands) | [Comandos](https://github.com/LegionKillfeed/LegionKillfeed/wiki/Spanish#commands) | [Befehls](https://github.com/LegionKillfeed/LegionKillfeed/wiki/German#commands) | [Commandes](https://github.com/LegionKillfeed/LegionKillfeed/wiki/French#commands) | [الأوامر](https://github.com/LegionKillfeed/LegionKillfeed/wiki/Arabic#commands) | [Команды](https://github.com/LegionKillfeed/LegionKillfeed/wiki/Russian#commands) | [Comandi](https://github.com/LegionKillfeed/LegionKillfeed/wiki/Italian#commands)
 [FAQs ](https://github.com/LegionKillfeed/LegionKillfeed/wiki/English#faqs) | [Preguntas](https://github.com/LegionKillfeed/LegionKillfeed/wiki/Spanish#faqs) | [Fragen](https://github.com/LegionKillfeed/LegionKillfeed/wiki/German#faqs) | [FAQs](https://github.com/LegionKillfeed/LegionKillfeed/wiki/French#faqs) | [أسئلة](https://github.com/LegionKillfeed/LegionKillfeed/wiki/Arabic#faqs) | [вопросы](https://github.com/LegionKillfeed/LegionKillfeed/wiki/Russian#faqs) | [Domande](https://github.com/LegionKillfeed/LegionKillfeed/wiki/Italian#faqs) |
+
+|     |     |
+| --- | --- |
+| **🏦 Economy & Gambling**<br><br>Customizable economy system with multipliers.  <br>Earn currency for kills, builds, and raiding.  <br>Gambling options: Roulette, blackjack, slots, dice-roll, rock paper scissors, coin-flip.  <br>Disable economy features like rob, work, fish, and daily earnings.  <br>Configure economy settings via `/settings economy`. | **👁️ Visual Killfeed & Buildfeed**<br><br>Real-time visual killfeed displaying who was shot, where, and with what weapon.  <br>Buildfeed logs construction details, including parts and location.  <br>Toggle location display with `/settings locations`. |
+| **👑 Assignable Role Levels**<br><br>Dynamic role assignment system.  <br>Roles: Founder/Owner, Admin, Moderator, Restarter, Whitelister.  <br>Subscriber setup via `/setup token`.  <br>Manage role permissions with `/settings admin roles`. | **🗺️ Heatmaps**<br><br>Automatically generated heatmaps for various metrics.<br>**Heatmap Types:**<br>PVP Damage, Kills, Player Locations, Ban on Entry.  <br>`/heatmaps kills` \| `/heatmaps locations` |
+| **🗃️ Timed Functions**<br><br>Automatic log downloads for server monitoring.  <br>Automated base damage scheduling with timezone support.  <br>Configure base damage toggles with `/schedule damage` commands. | **👊 /fight**<br><br>Challenge another Discord member to a fight.  <br>Loser is randomly timed out (Admins with 2FA enabled are immune). |
+| **🖼️ Set Server Logo via URL**<br><br>Upload your logo to [imgbb.com](https://imgbb.com) and apply it with `/settings add logo`. | **🎟️ Ticket System**<br><br>Built-in Discord ticketing system.  <br>Tracks exclusive player information upon ticket creation.  <br>Configure ticket panels with `/ticket setup panel`. |
+| **🏆 Global Leaderboards**<br><br>Tracks top players, servers, weapons, builds, and kills.  <br>Adapted from the Jeabers Killfeed scoring system.  <br>`/leaderboard` \| `/global` | **⚔️ PVE & PVP Feeds**<br><br>Dedicated tracking for both PVE and PVP encounters.  <br>Auto-updated statistics for player interactions.  <br>Toggle feeds with `/settings mode` options. |
+| **💰 Base Raiding**<br><br>Automated tracking of base damage and raiding statistics.  <br>Custom base radar with owner-managed ignore lists.  <br>Configure radar settings with `/base radar` commands. | **📍 Last Locations**<br><br>Custom location tracking for players with iZurvive integration.  <br>Works only when players are online to optimize resource usage.  <br>View last locations with `/last locations`. |
+| **🛠️ CFG Gameplay Editing**<br><br>Modify server configuration files like cfgGameplay.json directly via Discord.  <br>Add/remove Object Spawner and Spawn Gear files.  <br>`/gameplay edit` | **📊 Status & Heatmap Feeds**<br><br>Real-time auto-feed updates for status, heatmaps, and server resource usage.  <br>`/settings feeds clean` |
+| **🔥 Auto-Bans on Entry**<br><br>Ban players based on killfeed data.  <br>Triggers include: kills, deaths, logouts, building, placement, and more.  <br>Configure autoban settings with `/settings mode autoban`. | **📝 Custom Embeds**<br><br>Create Discord embeds with ease.  <br>Customizable without needing third-party tools.  <br>`/legion embed` |
+| **💀 Roasts on Death**<br><br>Automatically generate humorous roasts when a player dies.  <br>Community-driven with contributions credited in `/info`.  <br>Submit a roast with `/legion submit roast`. | **🤖 Expert Support**<br><br>Get direct coding assistance and troubleshooting from experienced developers.  <br>Directly accessible for server owners needing help. |
+
 
 
