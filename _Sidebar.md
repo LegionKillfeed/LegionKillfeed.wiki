@@ -2,13 +2,13 @@
 
 | Commands | FAQs |
 |---------|-------------|
-| [English](./English#commands) | [English](./English#faqs) |
-| [Español](./Spanish#commands) | [Español](./Spanish#faqs) |
-| [Deutsch](./German#commands) | [Deutsch](./German#faqs) |
-| [Français](./French#commands) | [Français](./French#faqs) |
-| [عربي](./Arabic#commands) | [عربي](./Arabic#faqs) |
-| [Русский](./Russian#commands) | [Русский](./Russian#faqs) |
-| [Italian](/Italian#commands) | [Italian](/Italian#faqs) |
+| [English](https://github.com/LegionKillfeed/LegionKillfeed/wiki/English#commands) | [English](https://github.com/LegionKillfeed/LegionKillfeed/wiki/English#faqs) |
+| [Español](https://github.com/LegionKillfeed/LegionKillfeed/wiki/Spanish#commands) | [Español](https://github.com/LegionKillfeed/LegionKillfeed/wiki/Spanish#faqs) |
+| [Deutsch](https://github.com/LegionKillfeed/LegionKillfeed/wiki/German#commands) | [Deutsch](https://github.com/LegionKillfeed/LegionKillfeed/wiki/German#faqs) |
+| [Français](https://github.com/LegionKillfeed/LegionKillfeed/wiki/French#commands) | [Français](https://github.com/LegionKillfeed/LegionKillfeed/wiki/French#faqs) |
+| [عربي](https://github.com/LegionKillfeed/LegionKillfeed/wiki/Arabic#commands) | [عربي](https://github.com/LegionKillfeed/LegionKillfeed/wiki/Arabic#faqs) |
+| [Русский](https://github.com/LegionKillfeed/LegionKillfeed/wiki/Russian#commands) | [Русский](https://github.com/LegionKillfeed/LegionKillfeed/wiki/Russian#faqs) |
+| [Italian](https://github.com/LegionKillfeed/LegionKillfeed/wiki/Italian#commands) | [Italian](https://github.com/LegionKillfeed/LegionKillfeed/wiki/Italian#faqs) |
 
 | [Official Website 🌐](https://killfeed.co/) | [![Discord for Legion Killfeed](https://killfeed.co/a/gh/LegionCord.png)](https://discord.gg/LegionKillfeed) |
 |---------|-------------|
